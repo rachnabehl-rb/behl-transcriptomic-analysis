@@ -7,9 +7,9 @@
 
 R analysis code for:
 
-> Behl R, Ghirardo A, Winkler JB, Jafarian S, Frungillo L, Spoel SH, Fischback A, Huber G, Koller R, Albert A, Mattes E, Gößl L, Mayer KFX, Johannes F, Lindermayr C, Schnitzler JP.
-> **GSNOR-dependent nitric oxide homeostasis promotes recovery from repeated climate stress across generations in *Arabidopsis thaliana*.**
-> *Journal of Experimental Botany* (2026). https://doi.org/10.1093/jxb/erag557
+> Behl R, Ghirardo A, Winkler JB, Jafarian S, Frungillo L, Spoel SH, Fischbach A, Huber G, Koller R, Albert A, Mattes E, Gößl L, Mayer KFX, Johannes F, Lindermayr C, Schnitzler JP.
+> **S-nitrosoglutathione reductase deficiency is associated with altered recovery from repeated climate stress across generations in *Arabidopsis thaliana*.**
+> *Journal of Experimental Botany* (2026), advance article. https://doi.org/10.1093/jxb/erag557
 
 Preprint: *bioRxiv* (2026), https://doi.org/10.64898/2026.08.05.742973
 
