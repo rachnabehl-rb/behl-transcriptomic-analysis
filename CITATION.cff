@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated article in Journal of Experimental Botany."
-title: "Analysis code for: GSNOR-dependent nitric oxide homeostasis promotes recovery from repeated climate stress across generations in Arabidopsis thaliana"
+title: "Analysis code for: S-nitrosoglutathione reductase deficiency is associated with altered recovery from repeated climate stress across generations in Arabidopsis thaliana"
 type: software
 authors:
   - family-names: Behl
@@ -17,7 +17,7 @@ keywords:
   - WGCNA
 preferred-citation:
   type: article
-  title: "GSNOR-dependent nitric oxide homeostasis promotes recovery from repeated climate stress across generations in Arabidopsis thaliana"
+  title: "S-nitrosoglutathione reductase deficiency is associated with altered recovery from repeated climate stress across generations in Arabidopsis thaliana"
   journal: "Journal of Experimental Botany"
   year: 2026
   doi: "10.1093/jxb/erag557"
@@ -35,7 +35,7 @@ preferred-citation:
       given-names: L.
     - family-names: Spoel
       given-names: S. H.
-    - family-names: Fischback
+    - family-names: Fischbach
       given-names: A.
     - family-names: Huber
       given-names: G.
